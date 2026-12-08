@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Form Login - Flask Web</title>
-    <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
 </head>
-   <body>
+<body>
     <div class="login-container">
-        <h2>form Login Mahasiswa</h2>
+        <h2>Form Login Mahasiswa</h2>
         <form action="{{ url_for('login') }}" method="post">
             <div class="form-group">
                 <label for="nm">Enter Name:</label>
