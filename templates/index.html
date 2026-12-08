@@ -1,9 +1,21 @@
-<html>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Login - Flask Web</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
+</head>
    <body>
-      <form action = "http://localhost:5000/login" method = "post">
-         <p>Enter Name:</p>
-         <p><input type = "text" name = "nm" /></p>
-         <p><input type = "submit" value = "submit" /></p>
-      </form>
-   </body>
+    <div class="login-container">
+        <h2>form Login Mahasiswa</h2>
+        <form action="{{ url_for('login') }}" method="post">
+            <div class="form-group">
+                <label for="nm">Enter Name:</label>
+                <input type="text" id="nm" name="nm" placeholder="Masukkan nama lengkap..." required />
+            </div>
+            <button type="submit" class="btn-submit">Submit</button>
+        </form>
+    </div>
+</body>
 </html>
